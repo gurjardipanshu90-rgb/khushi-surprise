@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Khushi ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at top,#ffb6d5,#f34d91 45%,#7b174c);font-family:Georgia,serif;color:#fff;text-align:center}
+.card{position:relative;z-index:2;width:min(90vw,520px);padding:42px 25px;border:1px solid #ffffff80;border-radius:28px;background:#ffffff20;backdrop-filter:blur(10px);box-shadow:0 20px 60px #4a062d55;animation:pop 1.2s ease both}
+h1{font-size:clamp(2.5rem,10vw,4.5rem);margin:0 0 12px;text-shadow:0 4px 18px #8b164f66}p{font-size:clamp(1.1rem,4vw,1.35rem);line-height:1.55;margin:12px 0}.rose{font-size:4rem;display:inline-block;animation:sway 2.5s ease-in-out infinite}.final{font-size:1.3rem;font-weight:bold;margin-top:25px;color:#fff4fa}.heart{position:fixed;bottom:-40px;z-index:1;pointer-events:none;animation:float linear forwards;filter:drop-shadow(0 3px 5px #8c174d55)}
+@keyframes float{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}@keyframes pop{from{opacity:0;transform:scale(.82) translateY(25px)}to{opacity:1;transform:scale(1) translateY(0)}}@keyframes sway{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+button{margin-top:18px;border:0;border-radius:999px;padding:13px 24px;background:#fff;color:#c02e70;font-size:1rem;font-weight:bold;cursor:pointer;box-shadow:0 7px 20px #650b3b44}button:active{transform:scale(.97)}
+</style></head>
+<body>
+<div class="card"><div class="rose">🌹</div><h1>Hey Khushi ❤️</h1>
+<p>Please don't be angry with me 🥺</p><p>You are my happiness, and you mean so much to me. 💗</p>
+<p>I'm sorry for my mistake. I just want to see you smile again. ❤️</p>
+<button onclick="document.getElementById('surprise').hidden=false;burst()">Tap for a hug 🤗</button>
+<p id="surprise" class="final" hidden>Forever Yours, Dipanshu ❤️</p>
+</div>
+<script>
+function heart(){const e=document.createElement('div');e.className='heart';e.textContent=['💗','💕','❤️','💖','💘'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(18+Math.random()*24)+'px';e.style.animationDuration=(5+Math.random()*5)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),10500)}
+function burst(){for(let i=0;i<24;i++)setTimeout(heart,i*45)}
+setInterval(heart,420);burst();
+</script></body></html>
